@@ -1,0 +1,234 @@
+/* AdminPanel.css */
+
+/* --- 1. Base Structure & Layout --- */
+.admin-panel {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Modern Font */
+  background-color: #eef1f6; /* Lighter background for the entire app */
+}
+
+/* --- 2. Header & Branding --- */
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1a2f4a; /* Darker, professional header */
+  color: white;
+  padding: 12px 25px;
+  flex-shrink: 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logo-title-container {
+  display: flex;
+  align-items: center;
+  transition: opacity 0.2s;
+}
+
+.logo-title-container:hover {
+  opacity: 0.9;
+}
+
+.logo-image {
+  height: 45px;
+  width: 45px;
+  margin-right: 12px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #5d7491; /* Subtle border for logo */
+}
+
+.logo-texts {
+  display: flex;
+  flex-direction: column;
+}
+
+.logo-name {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 2px;
+  color: #f0f2f5;
+}
+
+.admin-title {
+  margin: 0;
+  font-size: 13px;
+  color: #c4d0e0;
+  font-weight: 400;
+}
+
+.logout-button {
+  background-color: #dc3545; /* Red for alert/action */
+  border: none;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+.logout-button:hover {
+  background-color: #c82333;
+  transform: translateY(-1px);
+}
+
+
+/* --- 3. Body Layout --- */
+.admin-body {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+/* --- 4. Navigation (Sidebar) --- */
+.admin-nav {
+  width: 240px; /* Slightly wider sidebar */
+  background-color: #ffffff;
+  border-right: 1px solid #e0e0e0;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.05);
+  overflow-y: auto;
+  flex-shrink: 0;
+}
+
+.nav-button {
+  /* Resetting styles */
+  background: none;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  margin-bottom: 4px;
+  transition: all 0.2s ease-in-out;
+
+  /* Custom styles from React component's getButtonStyle */
+  padding: 10px 20px; 
+  font-size: 15px;
+  font-weight: 500;
+  
+  /* The color/background is now primarily handled by the inline `style` prop
+     in React for the dynamic active state (using getButtonStyle), 
+     but we'll define a good hover state here. */
+}
+
+.nav-button:hover {
+  background-color: #f0f4f9 !important; /* Lighter hover background */
+  color: #007bff !important; /* Primary color on hover */
+}
+
+/* Overriding the default hover/active states to ensure inline styles take precedence
+   for the active state and this CSS handles the non-active hover state cleanly. */
+.nav-button.active {
+  background-color: #e0f0ff !important; /* Very light blue for active background */
+  color: #007bff !important; /* Primary color for active text */
+  border-left: 4px solid #007bff; /* Highlight strip on the left */
+  padding-left: 16px; /* Adjust padding due to border-left */
+  font-weight: 600;
+}
+
+.nav-button.active svg {
+    color: #007bff !important; /* Ensure icon is primary color when active */
+}
+
+
+/* --- 5. Content Area --- */
+.admin-content {
+  flex: 1;
+  padding: 25px;
+  overflow-y: auto;
+  background-color: #eef1f6; /* Content area background matches the panel background */
+}
+
+/* --- 6. Responsive Adjustments --- */
+
+/* Tablets (max-width: 991px) - Sidebar collapses to a horizontal bar */
+@media screen and (max-width: 991px) {
+  .admin-body {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .admin-nav {
+    width: 100%;
+    height: auto;
+    flex-direction: row;
+    padding: 10px;
+    overflow-x: auto;
+    border-right: none;
+    border-bottom: 1px solid #ddd;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  }
+
+  .nav-button {
+    flex: 1 0 auto;
+    margin: 0 5px;
+    padding: 8px 10px;
+    font-size: 14px;
+    text-align: center;
+    white-space: nowrap;
+    border-left: none !important; /* Remove vertical strip on mobile */
+    padding-left: 10px !important; 
+  }
+  
+  .nav-button.active {
+    border-bottom: 3px solid #007bff !important; /* Use bottom strip instead */
+    border-left: none !important;
+    padding-bottom: 5px;
+    background-color: #f0f4f9 !important; /* Keep background light */
+  }
+
+  .admin-content {
+    padding: 20px;
+    height: auto;
+    background-color: #ffffff; /* Use white background for content on mobile */
+  }
+}
+
+/* Mobile phones (max-width: 576px) */
+@media screen and (max-width: 576px) {
+  .admin-header {
+    flex-direction: row; /* Keep header elements side-by-side if possible */
+    gap: 10px;
+  }
+  
+  .logo-title-container {
+      /* Keep branding to one line */
+      flex-direction: row;
+      align-items: center;
+  }
+  
+  .logo-texts {
+      display: none; /* Hide secondary text on smallest screens for space */
+  }
+
+  .logo-image {
+    height: 35px;
+    width: 35px;
+    margin-right: 0;
+  }
+
+  .admin-header {
+    padding: 10px;
+  }
+  
+  .admin-nav {
+    padding: 8px;
+  }
+
+  .nav-button {
+    padding: 6px 8px;
+    font-size: 12px;
+  }
+  
+  .nav-button svg {
+      display: none; /* Hide icon on small screens to save space */
+  }
+  
+  .logout-button {
+    padding: 8px 12px;
+  }
+}

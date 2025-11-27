@@ -1,0 +1,367 @@
+/* RoomsAdmin.css */
+
+.rooms-admin {
+  padding: 0;
+  max-width: 100%;
+  font-family: Arial, sans-serif;
+}
+
+.rooms-admin h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #243447;
+  font-weight: 600;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #007bff;
+}
+
+.rooms-admin h3 {
+  font-size: 20px;
+  margin: 30px 0 20px;
+  color: #243447;
+  font-weight: 600;
+}
+
+/* Search Input */
+.rooms-admin input[type="text"]:first-of-type {
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  width: 100%;
+  max-width: 400px;
+  margin-bottom: 20px;
+}
+
+.rooms-admin input[type="text"]:first-of-type:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+/* Table Styling */
+.rooms-admin table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 30px;
+  border: 1px solid #ddd;
+}
+
+.rooms-admin table thead {
+  background-color: #243447;
+  color: white;
+}
+
+.rooms-admin table th {
+  padding: 14px 12px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid #007bff;
+}
+
+.rooms-admin table tbody tr {
+  border-bottom: 1px solid #e9ecef;
+  transition: background-color 0.2s ease;
+}
+
+.rooms-admin table tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+.rooms-admin table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.rooms-admin table td {
+  padding: 14px 12px;
+  font-size: 14px;
+  color: #333;
+  vertical-align: middle;
+}
+
+/* Amenities Tags */
+.amenities-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.amenity-tag {
+  display: inline-block;
+  background-color: #e7f3ff;
+  color: #007bff;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+  border: 1px solid #cce5ff;
+}
+
+/* Action Buttons in Table */
+.rooms-admin table button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-right: 6px;
+  text-transform: capitalize;
+  letter-spacing: 0.3px;
+}
+
+.rooms-admin table button:first-child {
+  background-color: #007bff;
+  color: white;
+}
+
+.rooms-admin table button:first-child:hover {
+  background-color: #0056b3;
+  transform: translateY(-1px);
+  box-shadow: 0 3px 8px rgba(0, 123, 255, 0.3);
+}
+
+.rooms-admin table button:last-child {
+  background-color: #dc3545;
+  color: white;
+}
+
+.rooms-admin table button:last-child:hover {
+  background-color: #c82333;
+  transform: translateY(-1px);
+  box-shadow: 0 3px 8px rgba(220, 53, 69, 0.3);
+}
+
+/* Form Styling */
+.rooms-admin form {
+  background: #f8f9fa;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+  border: 1px solid #ddd;
+}
+
+.rooms-admin form input[type="text"],
+.rooms-admin form input[type="number"],
+.rooms-admin form textarea,
+.rooms-admin form input[type="file"] {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  box-sizing: border-box;
+}
+
+.rooms-admin form input:focus,
+.rooms-admin form textarea:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+.rooms-admin form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* Amenities Checkboxes */
+.amenities-checkboxes {
+  background: white;
+  padding: 15px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  margin-bottom: 15px;
+}
+
+.amenities-checkboxes label {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #333;
+  transition: color 0.2s ease;
+}
+
+.amenities-checkboxes label:hover {
+  color: #007bff;
+}
+
+.amenities-checkboxes input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin-right: 10px;
+  cursor: pointer;
+  accent-color: #007bff;
+}
+
+/* Form Buttons */
+.rooms-admin form button[type="submit"],
+.rooms-admin form button[type="button"] {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-right: 10px;
+}
+
+.rooms-admin form button[type="submit"] {
+  background-color: #28a745;
+  color: white;
+}
+
+.rooms-admin form button[type="submit"]:hover {
+  background-color: #218838;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(40, 167, 69, 0.3);
+}
+
+.rooms-admin form button[type="button"] {
+  background-color: #6c757d;
+  color: white;
+}
+
+.rooms-admin form button[type="button"]:hover {
+  background-color: #5a6268;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(108, 117, 125, 0.3);
+}
+
+/* Image Preview Container */
+.rooms-admin form > div[style*="display: flex"] {
+  margin-top: 10px;
+  margin-bottom: 15px;
+}
+
+/* Loading and No Data States */
+.rooms-admin > p {
+  text-align: center;
+  padding: 2rem;
+  color: #666;
+  font-size: 16px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1200px) {
+  .rooms-admin table {
+    font-size: 13px;
+  }
+
+  .rooms-admin table th,
+  .rooms-admin table td {
+    padding: 12px 10px;
+  }
+}
+
+@media screen and (max-width: 991px) {
+  .rooms-admin h2 {
+    font-size: 20px;
+  }
+
+  .rooms-admin h3 {
+    font-size: 18px;
+  }
+
+  .rooms-admin input[type="text"]:first-of-type {
+    max-width: 100%;
+  }
+
+  .rooms-admin table {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .rooms-admin table {
+    min-width: 1000px;
+  }
+
+  .rooms-admin form {
+    padding: 20px;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .rooms-admin h2 {
+    font-size: 18px;
+    padding-bottom: 10px;
+  }
+
+  .rooms-admin h3 {
+    font-size: 16px;
+    margin: 20px 0 15px;
+  }
+
+  .rooms-admin table {
+    min-width: 900px;
+    font-size: 12px;
+  }
+
+  .rooms-admin table th,
+  .rooms-admin table td {
+    padding: 10px 8px;
+  }
+
+  .rooms-admin table button {
+    padding: 5px 10px;
+    font-size: 11px;
+    margin-right: 4px;
+  }
+
+  .rooms-admin form {
+    padding: 15px;
+  }
+
+  .rooms-admin form input,
+  .rooms-admin form textarea {
+    padding: 10px;
+    font-size: 13px;
+  }
+
+  .rooms-admin form button {
+    padding: 10px 20px;
+    font-size: 13px;
+  }
+
+  .amenity-tag {
+    font-size: 11px;
+    padding: 3px 8px;
+  }
+}
+
+/* Scrollbar styling */
+.rooms-admin table::-webkit-scrollbar {
+  height: 8px;
+}
+
+.rooms-admin table::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.rooms-admin table::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+.rooms-admin table::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}

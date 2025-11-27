@@ -1,0 +1,167 @@
+/* Wrapper for the whole payment section */
+.payment-wrapper-unique {
+  max-width: 450px;
+  margin: 2rem auto;
+  padding: 25px 20px;
+  background-color: #f9f9fb;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Back button */
+.back-button-unique {
+  background: transparent;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  color: #007bff;
+  margin-bottom: 1rem;
+  transition: color 0.2s;
+}
+
+.back-button-unique:hover {
+  color: #0056b3;
+}
+
+/* Container inside wrapper */
+.payment-container-unique {
+  display: flex;
+  flex-direction: column;
+}
+
+.payment-container-unique h2 {
+  text-align: center;
+  margin-bottom: 1.2rem;
+  color: #333;
+}
+
+.payment-container-unique p {
+  margin: 6px 0;
+  font-size: 1rem;
+}
+
+/* Payment Dropdown */
+.payment-dropdown-unique {
+  position: relative;
+  margin: 15px 0;
+}
+
+.dropdown-selected {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.dropdown-selected:hover {
+  border-color: #007bff;
+}
+
+.dropdown-selected .dropdown-text {
+  margin-left: 8px;
+  flex-grow: 1;
+}
+
+.dropdown-arrow {
+  margin-left: 10px;
+  font-size: 0.8rem;
+}
+
+/* Dropdown list */
+.dropdown-list {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  width: 100%;
+  background: #fff;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  max-height: 200px;
+  overflow-y: auto;
+  z-index: 10;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Individual payment option */
+.dropdown-item {
+  display: flex;
+  align-items: center;
+  padding: 10px 12px;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-size: 0.95rem;
+}
+
+.dropdown-item:hover {
+  background-color: #f0f4f8;
+}
+
+.dropdown-item.active {
+  background-color: #d0ebff;
+}
+
+.dropdown-item .dropdown-text {
+  margin-left: 8px;
+}
+
+/* Transaction ID input */
+input[type="text"] {
+  width: 100%;
+  padding: 10px 12px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+}
+
+input[type="text"]:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 3px rgba(0,123,255,0.3);
+}
+
+/* Payment button */
+.payment-btn-unique {
+  width: 100%;
+  padding: 12px;
+  background-color: #007bff;
+  border: none;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 15px;
+  font-size: 1rem;
+  transition: background 0.3s;
+}
+
+.payment-btn-unique:hover {
+  background-color: #0056b3;
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .payment-wrapper-unique {
+    padding: 20px 15px;
+  }
+
+  .dropdown-selected, .dropdown-item {
+    font-size: 0.9rem;
+    padding: 8px 10px;
+  }
+
+  .payment-btn-unique {
+    padding: 10px;
+    font-size: 0.95rem;
+  }
+}
+
+
+

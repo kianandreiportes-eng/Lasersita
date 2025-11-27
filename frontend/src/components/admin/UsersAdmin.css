@@ -1,0 +1,215 @@
+/* UsersAdmin.css */
+
+/* --- General Container and Typography --- */
+.users-admin-container {
+    padding: 20px;
+    max-width: 100%;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+.users-admin-container h2 {
+    /* Consistent with other admin headers */
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #243447;
+    font-weight: 600;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #007bff; /* Consistent theme color */
+    display: flex;
+    align-items: center;
+}
+
+/* --- Filter Section --- */
+.filter-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: #f8f9fa;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    max-width: 500px;
+}
+
+.filter-section label {
+    font-weight: 600;
+    color: #243447;
+    font-size: 14px;
+}
+
+.filter-section input[type="date"] {
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.filter-section input[type="date"]:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+/* --- Table Styling (Consistent with other admin tables) --- */
+.users-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 30px;
+    border: 1px solid #ddd;
+}
+
+.users-table thead {
+    background-color: #243447; /* Dark blue header background */
+    color: white;
+}
+
+.users-table th {
+    padding: 14px 12px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid #007bff;
+}
+
+.users-table tbody tr {
+    border-bottom: 1px solid #e9ecef;
+    transition: background-color 0.2s ease;
+}
+
+.users-table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+.users-table td {
+    padding: 14px 12px;
+    font-size: 14px;
+    color: #333;
+    vertical-align: middle;
+}
+
+.users-table td[colspan="4"] {
+    text-align: center;
+    font-style: italic;
+    color: #666;
+}
+
+/* --- Action Buttons in Table --- */
+.users-table button {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-right: 6px;
+    text-transform: capitalize;
+    letter-spacing: 0.3px;
+    min-width: 60px;
+}
+
+/* Delete Button (Consistent red style) */
+.delete-btn {
+    background-color: #dc3545;
+    color: white;
+}
+
+.delete-btn:hover {
+    background-color: #c82333;
+    transform: translateY(-1px);
+    box-shadow: 0 3px 8px rgba(220, 53, 69, 0.3);
+}
+
+/* --- Pagination Styles (Consistent with SpaBookings) --- */
+.pagination {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-top: 20px;
+    gap: 8px;
+    padding: 10px 0;
+}
+
+.pagination button {
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: white;
+    color: #333;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+    min-width: 40px;
+    margin-right: 0; 
+}
+
+.pagination button:hover:not(.active) {
+    background-color: #f0f0f0;
+}
+
+.pagination button.active {
+    background-color: #007bff;
+    color: white;
+    border-color: #007bff;
+    font-weight: 600;
+}
+
+/* --- Responsive Design --- */
+@media screen and (max-width: 991px) {
+    .users-admin-container h2 {
+        font-size: 20px;
+    }
+
+    .filter-section {
+        flex-direction: column;
+        align-items: flex-start;
+        max-width: 100%;
+    }
+
+    .users-table {
+        display: block;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        min-width: 700px; 
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .users-admin-container h2 {
+        font-size: 18px;
+        padding-bottom: 10px;
+    }
+
+    .filter-section {
+        padding: 10px;
+    }
+    
+    .users-table {
+        min-width: 600px;
+        font-size: 12px;
+    }
+
+    .users-table th,
+    .users-table td {
+        padding: 10px 8px;
+    }
+
+    .users-table button {
+        padding: 5px 10px;
+        font-size: 11px;
+    }
+
+    .pagination {
+        justify-content: center;
+    }
+}

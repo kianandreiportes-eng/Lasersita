@@ -1,0 +1,211 @@
+/* AdminPayments.css */
+
+/* --- General Container and Typography --- */
+.admin-payments-wrapper {
+    padding: 20px;
+    max-width: 100%;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+.admin-payments-wrapper h2 {
+    /* Consistent with other admin headers */
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #243447;
+    font-weight: 600;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #007bff; /* Consistent theme color */
+    display: flex;
+    align-items: center;
+}
+
+/* --- Table Styling (Consistent with other admin tables) --- */
+.payments-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 30px;
+    border: 1px solid #ddd;
+}
+
+.payments-table thead {
+    background-color: #243447; /* Dark blue header background */
+    color: white;
+}
+
+.payments-table th {
+    padding: 14px 12px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid #007bff;
+}
+
+.payments-table tbody tr {
+    border-bottom: 1px solid #e9ecef;
+    transition: background-color 0.2s ease;
+}
+
+.payments-table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+.payments-table td {
+    padding: 14px 12px;
+    font-size: 14px;
+    color: #333;
+    vertical-align: middle;
+}
+
+/* Specific styling for nested text (Guest email) */
+.payments-table td small {
+    display: block;
+    color: #666;
+    font-size: 12px;
+    margin-top: 2px;
+}
+
+/* Proof Link Style */
+.payments-table td a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.payments-table td a:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+/* Payment Status Styling (Optional: add color based on status if needed) */
+/* Example: 
+.payments-table td:nth-child(8) {
+    font-weight: 600;
+}
+*/
+
+/* --- Action Buttons in Table --- */
+.payments-table button {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-right: 6px;
+    text-transform: capitalize;
+    letter-spacing: 0.3px;
+    min-width: 60px;
+    margin-bottom: 4px; /* Space between buttons if they wrap */
+}
+
+/* Approve Button (Green) */
+.approve-btn {
+    background-color: #28a745;
+    color: white;
+}
+
+.approve-btn:hover {
+    background-color: #218838;
+    transform: translateY(-1px);
+    box-shadow: 0 3px 8px rgba(40, 167, 69, 0.3);
+}
+
+/* Reject Button (Red) */
+.reject-btn {
+    background-color: #dc3545;
+    color: white;
+}
+
+.reject-btn:hover {
+    background-color: #c82333;
+    transform: translateY(-1px);
+    box-shadow: 0 3px 8px rgba(220, 53, 69, 0.3);
+}
+
+/* --- Loading State --- */
+.admin-payments-wrapper > p {
+    text-align: center;
+    padding: 2rem;
+    color: #666;
+    font-size: 16px;
+}
+
+/* --- Responsive Design --- */
+@media screen and (max-width: 1200px) {
+    .payments-table {
+        font-size: 13px;
+    }
+
+    .payments-table th,
+    .payments-table td {
+        padding: 12px 10px;
+    }
+}
+
+@media screen and (max-width: 991px) {
+    .admin-payments-wrapper h2 {
+        font-size: 20px;
+    }
+
+    .payments-table {
+        display: block;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .payments-table {
+        min-width: 1100px; /* Ensure table is wide enough to show all columns */
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .admin-payments-wrapper h2 {
+        font-size: 18px;
+        padding-bottom: 10px;
+    }
+
+    .payments-table {
+        min-width: 900px;
+        font-size: 12px;
+    }
+
+    .payments-table th,
+    .payments-table td {
+        padding: 10px 8px;
+    }
+
+    .payments-table button {
+        padding: 5px 8px;
+        font-size: 10px;
+        margin-right: 4px;
+        display: block; /* Stack buttons vertically for better tap target */
+    }
+}
+
+/* Scrollbar styling for horizontal overflow */
+.payments-table::-webkit-scrollbar {
+    height: 8px;
+}
+
+.payments-table::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+.payments-table::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+
+.payments-table::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}

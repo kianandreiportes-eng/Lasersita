@@ -1,0 +1,128 @@
+/* HEADER SECTION */
+.header {
+  background: linear-gradient(90deg, #0a3d62 0%, #1e90ff 100%);
+  color: #f0f0f0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 1.5rem;
+  font-family: Georgia, serif;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  border-bottom: 2px solid #a1caff;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.header-logo {
+  display: flex;
+  align-items: center;
+  font-size: 1.6rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #f0f0f0;
+  user-select: none;
+  cursor: default;
+  flex-shrink: 0;
+}
+
+.logo-image {
+  height: 44px;
+  width: 44px;
+  margin-right: 10px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #a1caff;
+  box-shadow: 0 0 8px rgba(161, 202, 255, 0.5);
+}
+
+.navbar {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  flex: 1;
+}
+
+.nav-item {
+  cursor: pointer;
+  font-weight: 600;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  font-size: 1rem;
+  color: #f0f0f0;
+  white-space: nowrap;
+}
+
+.nav-item:hover {
+  background-color: #a1caff;
+  color: #0a3d62;
+  transform: translateY(-1px);
+  box-shadow: 0 3px 8px rgba(161, 202, 255, 0.6);
+}
+
+.nav-item:active {
+  background-color: #7ea6e0;
+  color: #f0f0f0;
+}
+
+/* Tablets (≤768px) */
+@media screen and (max-width: 768px) {
+  .header {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0.7rem 1rem;
+  }
+
+  .navbar {
+    gap: 0.6rem;
+    justify-content: flex-end;
+  }
+
+  .logo-image {
+    width: 40px;
+    height: 40px;
+  }
+
+  .header-logo {
+    font-size: 1.4rem;
+  }
+
+  .nav-item {
+    padding: 0.3rem 0.7rem;
+    font-size: 0.95rem;
+  }
+}
+
+/* Mobile phones (≤480px) */
+@media screen and (max-width: 480px) {
+  .header {
+    flex-direction: column;
+    align-items: center;
+    padding: 0.6rem 1rem;
+    gap: 8px;
+  }
+
+  .navbar {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .header-logo {
+    font-size: 1.2rem;
+  }
+
+  .nav-item {
+    font-size: 0.9rem;
+    padding: 0.3rem 0.6rem;
+  }
+
+  .logo-image {
+    width: 36px;
+    height: 36px;
+  }
+}

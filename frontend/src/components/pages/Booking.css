@@ -1,0 +1,334 @@
+/* Booking.css */
+
+.booking-wrapper {
+  max-width: 960px;
+  margin: 20px auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  background: #fafafa;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.back-button {
+  background: none;
+  border: none;
+  color: #0077cc;
+  font-size: 1.1rem;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: color 0.3s ease;
+}
+
+.back-button:hover {
+  color: #005fa3;
+}
+
+.booking-layout {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.room-info {
+  flex: 1 1 320px;
+  max-width: 400px;
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+  text-align: center;
+}
+
+.room-image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.room-info h2 {
+  margin: 0 0 10px;
+  font-size: 1.6rem;
+  color: #222;
+}
+
+.description {
+  font-size: 1rem;
+  margin-bottom: 15px;
+  color: #555;
+  min-height: 60px;
+}
+
+.room-info p {
+  font-size: 1rem;
+  margin: 6px 0;
+  color: #444;
+}
+
+.total-price {
+  margin-top: 15px;
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: #1a8a34; /* green */
+}
+
+.booking-form {
+  flex: 1 1 320px;
+  max-width: 450px;
+  background: white;
+  border-radius: 8px;
+  padding: 25px 30px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+}
+
+.booking-form h3 {
+  margin-bottom: 20px;
+  font-size: 1.4rem;
+  color: #0077cc;
+  border-bottom: 2px solid #0077cc;
+  padding-bottom: 8px;
+}
+
+.booking-form label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  margin-top: 15px;
+  color: #333;
+}
+
+.booking-form input[type="text"],
+.booking-form input[type="email"],
+.booking-form input[type="datetime-local"],
+.booking-form input[type="number"],
+.booking-form select {
+  padding: 10px 12px;
+  border: 1.5px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.booking-form input[type="text"]:focus,
+.booking-form input[type="email"]:focus,
+.booking-form input[type="datetime-local"]:focus,
+.booking-form input[type="number"]:focus,
+.booking-form select:focus {
+  outline: none;
+  border-color: #0077cc;
+  box-shadow: 0 0 8px rgba(0, 119, 204, 0.3);
+}
+
+.booking-form input[readonly] {
+  background-color: #eee;
+  color: #777;
+  cursor: not-allowed;
+}
+
+.booking-form button {
+  margin-top: 30px;
+  padding: 12px 0;
+  background-color: #0077cc;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 1.15rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.booking-form button:hover:not(:disabled) {
+  background-color: #005fa3;
+}
+
+.booking-form button:disabled {
+  background-color: #a0c4ff;
+  cursor: not-allowed;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .booking-layout {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .room-info,
+  .booking-form {
+    max-width: 100%;
+  }
+}
+
+/* Tablets (max-width: 991px) */
+@media screen and (max-width: 991px) {
+  .about-title {
+    font-size: 2.2rem;
+  }
+
+  .about-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-image,
+  .about-text {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+
+  .about-text h3 {
+    font-size: 1.5rem;
+  }
+
+  .about-text {
+    font-size: 1rem;
+  }
+
+  .map-title {
+    font-size: 1.5rem;
+  }
+}
+
+/* Mobile phones (max-width: 576px) */
+@media screen and (max-width: 576px) {
+  .about-container {
+    padding: 20px 15px;
+    margin: 40px 10px;
+  }
+
+  .about-title {
+    font-size: 1.8rem;
+  }
+
+  .about-text h3 {
+    font-size: 1.3rem;
+  }
+
+  .about-text p {
+    font-size: 0.95rem;
+    text-align: left;
+  }
+
+  .map-title {
+    font-size: 1.3rem;
+  }
+
+  iframe {
+    height: 300px !important;
+  }
+}
+
+
+
+/* Unique styling for guest name input */
+/* Unique styling for guest name input - matching other inputs */
+.booking-name {
+  padding: 10px 12px;           /* same as other inputs */
+  border: 1.5px solid #ccc;     /* same border style */
+  border-radius: 6px;           /* same rounding */
+  font-size: 1rem;              /* same font size */
+  width: 94%;                  /* full width like other inputs */
+  transition: border-color 0.3s ease;
+}
+
+.booking-name:focus {
+  outline: none;
+  border-color: #0077cc;        /* same focus border as others */
+  box-shadow: 0 0 8px rgba(0, 119, 204, 0.3); /* same focus effect */
+}
+
+.booking-name[readonly] {
+  background-color: #eee;       /* same readonly styling */
+  color: #777;
+  cursor: not-allowed;
+}
+
+
+
+
+
+
+
+
+/* Booking.css */
+
+/* Payment dropdown styling */
+/* Payment Dropdown Styles */
+.payment-dropdown {
+  position: relative;
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.dropdown-button {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.5px solid #ccc;
+  border-radius: 6px;
+  background-color: #fff;
+  cursor: pointer;
+  font-size: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.dropdown-button:hover {
+  border-color: #0077cc;
+  background-color: #f5faff;
+}
+
+.dropdown-button .arrow {
+  font-size: 12px;
+  margin-left: 8px;
+}
+
+.dropdown-options {
+  position: absolute;
+  top: 110%;
+  left: 0;
+  width: 100%;
+  border: 1.5px solid #ccc;
+  border-radius: 6px;
+  background-color: #fff;
+  z-index: 10;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.dropdown-option {
+  display: flex;
+  align-items: center;
+  padding: 10px 12px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.dropdown-option:hover {
+  background-color: #f0f8ff;
+}
+
+.dropdown-option svg {
+  font-size: 20px;
+  color: #0077cc;
+  margin-right: 8px;
+}
+
+.dropdown-option.selected {
+  background-color: #e6f0ff;
+}
+
+/* Remove icon from main button */
+.dropdown-button svg {
+  display: none;
+}

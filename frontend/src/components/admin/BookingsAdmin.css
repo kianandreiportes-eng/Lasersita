@@ -1,0 +1,297 @@
+/* BookingsAdmin.css */
+
+.bookings-admin {
+  padding: 0;
+  max-width: 100%;
+  font-family: Arial, sans-serif;
+}
+
+.bookings-admin h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #243447;
+  font-weight: 600;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #007bff;
+  display: flex;
+  align-items: center;
+}
+
+/* Filters Section */
+.filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.filters input,
+.filters select {
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  flex: 1;
+  min-width: 200px;
+}
+
+.filters input:focus,
+.filters select:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+.filters select {
+  cursor: pointer;
+  background-color: white;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23333' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  padding-right: 35px;
+}
+
+/* Table Styling */
+.bookings-admin table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+}
+
+.bookings-admin table thead {
+  background-color: #243447;
+  color: white;
+}
+
+.bookings-admin table th {
+  padding: 14px 12px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid #007bff;
+}
+
+.bookings-admin table tbody tr {
+  border-bottom: 1px solid #e9ecef;
+  transition: background-color 0.2s ease;
+}
+
+.bookings-admin table tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+.bookings-admin table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.bookings-admin table td {
+  padding: 14px 12px;
+  font-size: 14px;
+  color: #333;
+  vertical-align: middle;
+}
+
+/* Status Select Dropdown in Table */
+.bookings-admin table select {
+  padding: 6px 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 13px;
+  cursor: pointer;
+  background-color: white;
+  transition: border-color 0.2s ease;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10' viewBox='0 0 12 12'%3E%3Cpath fill='%23333' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 8px center;
+  padding-right: 28px;
+}
+
+.bookings-admin table select:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+/* Delete Button */
+.delete-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: capitalize;
+  letter-spacing: 0.3px;
+  background-color: #dc3545;
+  color: white;
+}
+
+.delete-btn:hover {
+  background-color: #c82333;
+  transform: translateY(-1px);
+  box-shadow: 0 3px 8px rgba(220, 53, 69, 0.3);
+}
+
+/* Pagination */
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+  padding: 15px 0;
+}
+
+.pagination button {
+  padding: 8px 16px;
+  border: 1px solid #007bff;
+  background-color: #007bff;
+  color: white;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.pagination button:hover:not(:disabled) {
+  background-color: #0056b3;
+  border-color: #0056b3;
+  transform: translateY(-1px);
+  box-shadow: 0 3px 8px rgba(0, 123, 255, 0.3);
+}
+
+.pagination button:disabled {
+  background-color: #6c757d;
+  border-color: #6c757d;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.pagination span {
+  font-size: 14px;
+  color: #333;
+  font-weight: 500;
+}
+
+/* Loading and No Data States */
+.bookings-admin > p {
+  text-align: center;
+  padding: 2rem;
+  color: #666;
+  font-size: 16px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1200px) {
+  .bookings-admin table {
+    font-size: 13px;
+  }
+
+  .bookings-admin table th,
+  .bookings-admin table td {
+    padding: 12px 10px;
+  }
+}
+
+@media screen and (max-width: 991px) {
+  .bookings-admin h2 {
+    font-size: 20px;
+  }
+
+  .filters {
+    gap: 10px;
+  }
+
+  .filters input,
+  .filters select {
+    min-width: 150px;
+  }
+
+  .bookings-admin table {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    min-width: 1000px;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .bookings-admin h2 {
+    font-size: 18px;
+    padding-bottom: 10px;
+  }
+
+  .filters {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .filters input,
+  .filters select {
+    width: 100%;
+    min-width: 100%;
+  }
+
+  .bookings-admin table {
+    min-width: 900px;
+    font-size: 12px;
+  }
+
+  .bookings-admin table th,
+  .bookings-admin table td {
+    padding: 10px 8px;
+  }
+
+  .bookings-admin table select {
+    font-size: 11px;
+    padding: 5px 8px;
+  }
+
+  .delete-btn {
+    padding: 5px 10px;
+    font-size: 11px;
+  }
+
+  .pagination {
+    gap: 10px;
+  }
+
+  .pagination button {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+
+  .pagination span {
+    font-size: 12px;
+  }
+}
+
+/* Scrollbar styling */
+.bookings-admin table::-webkit-scrollbar {
+  height: 8px;
+}
+
+.bookings-admin table::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.bookings-admin table::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+.bookings-admin table::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}

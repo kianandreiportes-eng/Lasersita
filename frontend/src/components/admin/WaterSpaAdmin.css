@@ -1,0 +1,339 @@
+/* WaterSpaAdmin.css */
+
+/* --- General Container and Typography --- */
+.waterspa-admin {
+    padding: 20px;
+    max-width: 100%;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+.waterspa-admin h2 {
+    /* Consistent with other admin headers */
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #243447;
+    font-weight: 600;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #007bff;
+    display: flex;
+    align-items: center;
+}
+
+.waterspa-admin h3 {
+    /* Consistent with other admin headers */
+    font-size: 20px;
+    margin: 30px 0 20px;
+    color: #243447;
+    font-weight: 600;
+}
+
+/* --- Search Input (Consistent with RoomsAdmin) --- */
+.waterspa-admin .search-input {
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    width: 100%;
+    max-width: 400px;
+    margin-bottom: 20px;
+}
+
+.waterspa-admin .search-input:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+/* --- Table Styling (Consistent with RoomsAdmin) --- */
+.waterspa-admin .service-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 30px;
+    border: 1px solid #ddd;
+}
+
+.waterspa-admin .service-table thead {
+    background-color: #243447;
+    color: white;
+}
+
+.waterspa-admin .service-table th {
+    padding: 14px 12px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid #007bff;
+}
+
+.waterspa-admin .service-table tbody tr {
+    border-bottom: 1px solid #e9ecef;
+    transition: background-color 0.2s ease;
+}
+
+.waterspa-admin .service-table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+.waterspa-admin .service-table td {
+    padding: 14px 12px;
+    font-size: 14px;
+    color: #333;
+    vertical-align: middle;
+}
+
+/* Image styling within the table */
+.waterspa-admin .service-table td img {
+    border-radius: 4px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto; /* Center image in cell */
+}
+
+/* Availability Status Tags */
+.waterspa-admin .available {
+    display: inline-block;
+    background-color: #d4edda; /* Light green */
+    color: #155724; /* Dark green */
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.waterspa-admin .unavailable {
+    display: inline-block;
+    background-color: #f8d7da; /* Light red */
+    color: #721c24; /* Dark red */
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+/* --- Action Buttons in Table (Consistent with RoomsAdmin) --- */
+.waterspa-admin .service-table button {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-right: 6px;
+    text-transform: capitalize;
+    letter-spacing: 0.3px;
+    min-width: 60px;
+}
+
+.waterspa-admin .service-table button:first-child { /* Edit button */
+    background-color: #007bff;
+    color: white;
+}
+
+.waterspa-admin .service-table button:first-child:hover {
+    background-color: #0056b3;
+    transform: translateY(-1px);
+    box-shadow: 0 3px 8px rgba(0, 123, 255, 0.3);
+}
+
+.waterspa-admin .service-table button:last-child { /* Delete button */
+    background-color: #dc3545;
+    color: white;
+}
+
+.waterspa-admin .service-table button:last-child:hover {
+    background-color: #c82333;
+    transform: translateY(-1px);
+    box-shadow: 0 3px 8px rgba(220, 53, 69, 0.3);
+}
+
+/* --- Form Styling (Consistent with RoomsAdmin) --- */
+.waterspa-admin .service-form {
+    background: #f8f9fa;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+    border: 1px solid #ddd;
+}
+
+.waterspa-admin .service-form input[type="text"],
+.waterspa-admin .service-form input[type="number"],
+.waterspa-admin .service-form textarea,
+.waterspa-admin .service-form select,
+.waterspa-admin .service-form input[type="file"] {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    box-sizing: border-box;
+}
+
+.waterspa-admin .service-form input:focus,
+.waterspa-admin .service-form textarea:focus,
+.waterspa-admin .service-form select:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+.waterspa-admin .service-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+/* Form Buttons */
+.waterspa-admin .service-form button[type="submit"],
+.waterspa-admin .service-form button[type="button"] {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-right: 10px;
+}
+
+.waterspa-admin .service-form button[type="submit"] {
+    background-color: #28a745; /* Green for Add/Update */
+    color: white;
+}
+
+.waterspa-admin .service-form button[type="submit"]:hover {
+    background-color: #218838;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(40, 167, 69, 0.3);
+}
+
+.waterspa-admin .service-form button[type="button"] { /* Cancel button */
+    background-color: #6c757d;
+    color: white;
+}
+
+.waterspa-admin .service-form button[type="button"]:hover {
+    background-color: #5a6268;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(108, 117, 125, 0.3);
+}
+
+/* --- Loading and No Data States --- */
+.waterspa-admin > p {
+    text-align: center;
+    padding: 2rem;
+    color: #666;
+    font-size: 16px;
+}
+
+/* --- Responsive Design --- */
+@media screen and (max-width: 1200px) {
+    .waterspa-admin .service-table {
+        font-size: 13px;
+    }
+
+    .waterspa-admin .service-table th,
+    .waterspa-admin .service-table td {
+        padding: 12px 10px;
+    }
+}
+
+@media screen and (max-width: 991px) {
+    .waterspa-admin h2 {
+        font-size: 20px;
+    }
+
+    .waterspa-admin h3 {
+        font-size: 18px;
+    }
+
+    .waterspa-admin .search-input {
+        max-width: 100%;
+    }
+
+    .waterspa-admin .service-table {
+        display: block;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        min-width: 850px; /* Ensure table remains legible on mobile */
+    }
+
+    .waterspa-admin .service-form {
+        padding: 20px;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .waterspa-admin h2 {
+        font-size: 18px;
+        padding-bottom: 10px;
+    }
+
+    .waterspa-admin h3 {
+        font-size: 16px;
+        margin: 20px 0 15px;
+    }
+
+    .waterspa-admin .service-table {
+        min-width: 700px;
+        font-size: 12px;
+    }
+
+    .waterspa-admin .service-table th,
+    .waterspa-admin .service-table td {
+        padding: 10px 8px;
+    }
+
+    .waterspa-admin .service-table button {
+        padding: 5px 10px;
+        font-size: 11px;
+        margin-right: 4px;
+    }
+
+    .waterspa-admin .service-form {
+        padding: 15px;
+    }
+
+    .waterspa-admin .service-form input,
+    .waterspa-admin .service-form textarea,
+    .waterspa-admin .service-form select {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .waterspa-admin .service-form button {
+        padding: 10px 20px;
+        font-size: 13px;
+    }
+}
+
+/* Scrollbar styling for horizontal overflow */
+.waterspa-admin .service-table::-webkit-scrollbar {
+    height: 8px;
+}
+
+.waterspa-admin .service-table::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+.waterspa-admin .service-table::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+
+.waterspa-admin .service-table::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}

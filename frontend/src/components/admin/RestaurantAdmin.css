@@ -1,0 +1,373 @@
+/* RestaurantAdmin.css */
+
+.restaurant-admin {
+  padding: 0;
+  max-width: 100%;
+  font-family: Arial, sans-serif;
+}
+
+.restaurant-admin h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #243447;
+  font-weight: 600;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #007bff;
+  display: flex;
+  align-items: center;
+}
+
+.restaurant-admin h3 {
+  font-size: 20px;
+  margin: 30px 0 20px;
+  color: #243447;
+  font-weight: 600;
+}
+
+/* Search Container */
+.search-container {
+  margin-bottom: 20px;
+}
+
+.search-input {
+  width: 100%;
+  max-width: 400px;
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+/* Table Styling */
+.restaurant-admin table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 30px;
+  border: 1px solid #ddd;
+}
+
+.restaurant-admin table thead {
+  background-color: #243447;
+  color: white;
+}
+
+.restaurant-admin table th {
+  padding: 14px 12px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid #007bff;
+}
+
+.restaurant-admin table tbody tr {
+  border-bottom: 1px solid #e9ecef;
+  transition: background-color 0.2s ease;
+}
+
+.restaurant-admin table tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+.restaurant-admin table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.restaurant-admin table td {
+  padding: 14px 12px;
+  font-size: 14px;
+  color: #333;
+  vertical-align: middle;
+}
+
+.restaurant-admin table td img {
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Action Buttons in Table */
+.restaurant-admin table button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-right: 6px;
+  text-transform: capitalize;
+  letter-spacing: 0.3px;
+}
+
+.restaurant-admin table button:first-child {
+  background-color: #007bff;
+  color: white;
+}
+
+.restaurant-admin table button:first-child:hover {
+  background-color: #0056b3;
+  transform: translateY(-1px);
+  box-shadow: 0 3px 8px rgba(0, 123, 255, 0.3);
+}
+
+.restaurant-admin table button:last-child {
+  background-color: #dc3545;
+  color: white;
+}
+
+.restaurant-admin table button:last-child:hover {
+  background-color: #c82333;
+  transform: translateY(-1px);
+  box-shadow: 0 3px 8px rgba(220, 53, 69, 0.3);
+}
+
+/* Form Styling */
+.restaurant-form {
+  background: #f8f9fa;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+  border: 1px solid #ddd;
+}
+
+.restaurant-form input[type="text"],
+.restaurant-form input[type="number"],
+.restaurant-form textarea,
+.restaurant-form select,
+.restaurant-form input[type="file"] {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  box-sizing: border-box;
+}
+
+.restaurant-form input:focus,
+.restaurant-form textarea:focus,
+.restaurant-form select:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+.restaurant-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.restaurant-form select {
+  cursor: pointer;
+  background-color: white;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23333' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  padding-right: 35px;
+}
+
+/* Checkbox Label */
+.restaurant-form label {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #333;
+  font-weight: 500;
+}
+
+.restaurant-form input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin-right: 10px;
+  cursor: pointer;
+  accent-color: #007bff;
+}
+
+/* Image Preview */
+.restaurant-form > div[style*="marginTop"] {
+  margin-bottom: 15px;
+}
+
+.restaurant-form > div img {
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border: 2px solid #ddd;
+}
+
+/* Form Buttons */
+.restaurant-form button[type="submit"],
+.restaurant-form button[type="button"] {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-right: 10px;
+}
+
+.restaurant-form button[type="submit"] {
+  background-color: #28a745;
+  color: white;
+}
+
+.restaurant-form button[type="submit"]:hover {
+  background-color: #218838;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(40, 167, 69, 0.3);
+}
+
+.restaurant-form .cancel-btn {
+  background-color: #6c757d;
+  color: white;
+}
+
+.restaurant-form .cancel-btn:hover {
+  background-color: #5a6268;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(108, 117, 125, 0.3);
+}
+
+/* Loading and No Data States */
+.restaurant-admin > p {
+  text-align: center;
+  padding: 2rem;
+  color: #666;
+  font-size: 16px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1200px) {
+  .restaurant-admin table {
+    font-size: 13px;
+  }
+
+  .restaurant-admin table th,
+  .restaurant-admin table td {
+    padding: 12px 10px;
+  }
+
+  .restaurant-admin table td img {
+    width: 70px !important;
+    height: 50px !important;
+  }
+}
+
+@media screen and (max-width: 991px) {
+  .restaurant-admin h2 {
+    font-size: 20px;
+  }
+
+  .restaurant-admin h3 {
+    font-size: 18px;
+  }
+
+  .search-input {
+    max-width: 100%;
+  }
+
+  .restaurant-admin table {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    min-width: 1000px;
+  }
+
+  .restaurant-form {
+    padding: 20px;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .restaurant-admin h2 {
+    font-size: 18px;
+    padding-bottom: 10px;
+  }
+
+  .restaurant-admin h3 {
+    font-size: 16px;
+    margin: 20px 0 15px;
+  }
+
+  .restaurant-admin table {
+    min-width: 900px;
+    font-size: 12px;
+  }
+
+  .restaurant-admin table th,
+  .restaurant-admin table td {
+    padding: 10px 8px;
+  }
+
+  .restaurant-admin table td img {
+    width: 60px !important;
+    height: 45px !important;
+  }
+
+  .restaurant-admin table button {
+    padding: 5px 10px;
+    font-size: 11px;
+    margin-right: 4px;
+  }
+
+  .restaurant-form {
+    padding: 15px;
+  }
+
+  .restaurant-form input,
+  .restaurant-form textarea,
+  .restaurant-form select {
+    padding: 10px;
+    font-size: 13px;
+  }
+
+  .restaurant-form button {
+    padding: 10px 20px;
+    font-size: 13px;
+    margin-right: 6px;
+  }
+
+  .restaurant-form > div img {
+    width: 100px !important;
+    height: 75px !important;
+  }
+}
+
+/* Scrollbar styling */
+.restaurant-admin table::-webkit-scrollbar {
+  height: 8px;
+}
+
+.restaurant-admin table::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.restaurant-admin table::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+.restaurant-admin table::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}

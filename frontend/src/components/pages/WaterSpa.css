@@ -1,0 +1,195 @@
+/* WaterSpa.css - Based on Rooms.css Design Principles */
+
+/* --- Main Container & Typography --- */
+.spa-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #2c2c2c;
+}
+
+.spa-title {
+    font-size: 3rem; 
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 25px;
+    color: #0077cc; /* Consistent theme color (Blue) */
+    letter-spacing: 1.5px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #f0f0f0;
+    text-transform: uppercase;
+}
+
+/* --- Header Image and Description --- */
+.spa-content {
+    /* Ito ang pinahusay na wrapper, tulad ng napag-usapan */
+    background-color: #fcfcfc; 
+    padding: 30px 20px; 
+    border-radius: 16px; 
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08); 
+    margin-bottom: 40px;
+}
+
+.spa-image {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.4s ease;
+}
+
+.spa-image:hover {
+    transform: scale(1.01);
+}
+
+.spa-description {
+    font-size: 1.15rem;
+    text-align: center;
+    margin-bottom: 40px;
+    color: #555555;
+    line-height: 1.6;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* --- Spa Services List (Grid Layout) --- */
+.spa-services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 35px;
+    margin-top: 20px;
+}
+
+/* --- Service Card (Similar to room-card) --- */
+.spa-service-card {
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+    border: 1px solid #eee;
+}
+
+.spa-service-card:hover {
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.15);
+    transform: translateY(-5px); /* Lift effect */
+}
+
+.spa-service-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-bottom: 1px solid #eee;
+    transition: transform 0.4s ease;
+}
+
+.spa-service-card:hover .spa-service-image {
+    transform: scale(1.08); /* Zoom effect on hover */
+}
+
+.spa-service-info {
+    padding: 20px 25px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.service-name {
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin: 0 0 10px;
+    color: #222222;
+}
+
+.service-description {
+    font-size: 1rem;
+    color: #666666;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+/* --- Service Footer and Button --- */
+.service-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px dashed #eee;
+    padding-top: 15px;
+}
+
+.service-price {
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: #c0392b; /* Highlighted price color */
+}
+
+.book-now-btn {
+    background-color: #0077cc; /* Primary button color */
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 25px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(0, 119, 204, 0.4);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+.book-now-btn:hover {
+    background-color: #005fa3;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 95, 163, 0.6);
+}
+
+/* --- Responsive Design --- */
+
+/* Mobile Phones (max-width: 600px) */
+@media (max-width: 600px) {
+    .spa-title {
+        font-size: 2.2rem;
+    }
+
+    .spa-description {
+        font-size: 1rem;
+    }
+    
+    .spa-image {
+        max-height: 250px;
+        border-radius: 10px;
+    }
+
+    .spa-service-card {
+        max-width: 400px;
+        margin: 0 auto;
+    }
+    
+    .service-name {
+        font-size: 1.4rem;
+    }
+
+    .service-footer {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+
+    .book-now-btn {
+        width: 100%;
+        padding: 10px 15px;
+    }
+}
+
+/* Tablets (max-width: 991px) */
+@media screen and (max-width: 991px) {
+    .spa-services {
+        gap: 25px;
+    }
+}

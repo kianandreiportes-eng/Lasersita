@@ -1,0 +1,249 @@
+/* SpaBookings.css */
+
+/* --- General Container and Typography --- */
+.spa-bookings-container {
+    padding: 20px;
+    max-width: 100%;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+.spa-bookings-title {
+    /* Consistent with rooms-admin h2 */
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #243447;
+    font-weight: 600;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #007bff; /* Consistent theme color */
+    display: flex;
+    align-items: center;
+}
+
+/* --- Table Styling (Copied from RoomsAdmin for consistency) --- */
+.spa-bookings-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 30px;
+    border: 1px solid #ddd;
+}
+
+.spa-bookings-table thead {
+    background-color: #243447; /* Dark blue header background */
+    color: white;
+}
+
+.spa-bookings-table th {
+    padding: 14px 12px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid #007bff;
+}
+
+.spa-bookings-table tbody tr {
+    border-bottom: 1px solid #e9ecef;
+    transition: background-color 0.2s ease;
+}
+
+.spa-bookings-table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+.spa-bookings-table td {
+    padding: 14px 12px;
+    font-size: 14px;
+    color: #333;
+    vertical-align: middle;
+}
+
+/* --- Select Fields (Status and Payment Status) --- */
+.spa-bookings-table select {
+    padding: 8px 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 13px;
+    cursor: pointer;
+    background-color: white;
+    width: 100%; /* Default width */
+    max-width: 120px; /* Standardize width for better alignment */
+    transition: border-color 0.3s;
+    /* Optional: Hide default arrow and use a custom one if needed, but for simplicity, we'll just style the box. */
+}
+
+.spa-bookings-table select:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+/* --- Action Buttons in Table --- */
+.spa-bookings-table button {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-right: 6px;
+    text-transform: capitalize;
+    letter-spacing: 0.3px;
+    min-width: 60px; /* Ensure buttons don't get too small */
+}
+
+/* Save/Update Button (Corresponds to RoomsAdmin 'Edit' button style) */
+.update-btn {
+    background-color: #007bff;
+    color: white;
+}
+
+.update-btn:hover {
+    background-color: #0056b3;
+    transform: translateY(-1px);
+    box-shadow: 0 3px 8px rgba(0, 123, 255, 0.3);
+}
+
+/* Delete Button (Corresponds to RoomsAdmin 'Delete' button style) */
+.delete-btn {
+    background-color: #dc3545;
+    color: white;
+}
+
+.delete-btn:hover {
+    background-color: #c82333;
+    transform: translateY(-1px);
+    box-shadow: 0 3px 8px rgba(220, 53, 69, 0.3);
+}
+
+/* --- Pagination Styles --- */
+.pagination {
+    display: flex;
+    justify-content: flex-end; /* Align right or center */
+    align-items: center;
+    margin-top: 20px;
+    gap: 8px;
+    padding: 10px 0;
+}
+
+.pagination button {
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: white;
+    color: #333;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+    min-width: 40px;
+    margin-right: 0; /* Override table button margin */
+}
+
+.pagination button:hover:not(.active) {
+    background-color: #f0f0f0;
+}
+
+.pagination button.active {
+    background-color: #007bff;
+    color: white;
+    border-color: #007bff;
+    font-weight: 600;
+}
+
+/* --- Loading and No Data States --- */
+.spa-bookings-container > p {
+    text-align: center;
+    padding: 2rem;
+    color: #666;
+    font-size: 16px;
+}
+
+/* --- Responsive Design (Ensures horizontal scroll on small screens) --- */
+@media screen and (max-width: 1200px) {
+    .spa-bookings-table {
+        font-size: 13px;
+    }
+
+    .spa-bookings-table th,
+    .spa-bookings-table td {
+        padding: 12px 10px;
+    }
+}
+
+@media screen and (max-width: 991px) {
+    .spa-bookings-title {
+        font-size: 20px;
+    }
+
+    .spa-bookings-table {
+        display: block;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .spa-bookings-table {
+        min-width: 1000px; /* Ensure table remains legible on mobile */
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .spa-bookings-title {
+        font-size: 18px;
+        padding-bottom: 10px;
+    }
+
+    .spa-bookings-table {
+        min-width: 900px;
+        font-size: 12px;
+    }
+
+    .spa-bookings-table th,
+    .spa-bookings-table td {
+        padding: 10px 8px;
+    }
+
+    .spa-bookings-table button {
+        padding: 5px 8px;
+        font-size: 10px;
+        margin-right: 4px;
+    }
+
+    .spa-bookings-table select {
+        width: 90px;
+        font-size: 11px;
+    }
+    
+    .pagination {
+        justify-content: center;
+    }
+
+    .pagination button {
+        padding: 6px 10px;
+        font-size: 12px;
+    }
+}
+
+/* Scrollbar styling for horizontal overflow (Copied from RoomsAdmin) */
+.spa-bookings-table::-webkit-scrollbar {
+    height: 8px;
+}
+
+.spa-bookings-table::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+.spa-bookings-table::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+
+.spa-bookings-table::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
